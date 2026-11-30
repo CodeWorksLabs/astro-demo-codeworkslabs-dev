@@ -1,6 +1,7 @@
 ---
 import "../styles.css";
 import SiteFooter from "../components/SiteFooter.astro";
+import CwlNavigation from "../components/CwlNavigation.astro";
 
 const items = [
   { name: "Astro Analytics", status: "Experimental", body: "Provider-flexible analytics with explicit environment control and a Starlight-aware wrapper." },
@@ -11,9 +12,9 @@ const items = [
 
 <!doctype html>
 <html lang="en">
-  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width" /><meta name="description" content="CodeWorksLabs demonstrations and previews for Astro." /><title>Astro Demos — CodeWorksLabs</title></head>
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width" /><meta name="description" content="CodeWorksLabs demonstrations and previews for Astro." /><title>Astro Demos — CodeWorksLabs</title><link rel="icon" href="/favicon.png" type="image/png" /></head>
   <body>
-    <header><a href="https://codeworkslabs.dev/">CWL / LABS</a><div class="header-navs"><nav aria-label="Primary navigation"><a href="https://codeworkslabs.dev/products/">Products</a><a href="https://codeworkslabs.dev/platforms/">Platforms</a><a href="https://demo.codeworkslabs.dev/">Demos</a><a href="https://docs.codeworkslabs.dev/">Docs</a></nav><nav class="utility-navigation" aria-label="Help and community"><a href="https://codeworkslabs.dev/blog/">Blog</a><a href="https://codeworkslabs.dev/support/">Support</a><a href="https://forum.codeworkslabs.dev/">Forum ↗</a></nav></div></header>
+    <CwlNavigation />
     <main><section class="hero"><div class="orb">A</div><p>PLATFORM / ASTRO</p><h1>Fast pages.<br /><em>Thoughtful systems.</em></h1><span>Working examples will appear here only when the exact demonstration is ready and verified.</span></section><section class="list">{items.map((item, index) => <article><b>0{index + 1}</b><div><small>{item.status}</small><h2>{item.name}</h2><p>{item.body}</p></div><span>Preview record</span></article>)}</section></main>
     <SiteFooter theme="light" />
   </body>
