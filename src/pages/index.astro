@@ -12,7 +12,11 @@ const items = [
 
 <!doctype html>
 <html lang="en">
-  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width" /><meta name="description" content="CodeWorksLabs demonstrations and previews for Astro." /><title>Astro Demos — CodeWorksLabs</title><link rel="icon" href="/favicon.png" type="image/png" /></head>
+  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width" /><meta name="description" content="CodeWorksLabs demonstrations and previews for Astro." /><title>Astro Demos — CodeWorksLabs</title><link rel="icon" href="/brand/favicon-v1.svg" type="image/svg+xml" />
+    <link rel="icon" href="/brand/favicon-v1-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/brand/favicon-v1-16.png" type="image/png" sizes="16x16" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" /></head>
   <body>
     <CwlNavigation />
     <main><section class="hero"><div class="orb">A</div><p>PLATFORM / ASTRO</p><h1>Fast pages.<br /><em>Thoughtful systems.</em></h1><span>Working examples will appear here only when the exact demonstration is ready and verified.</span></section><section class="list">{items.map((item, index) => <article><b>0{index + 1}</b><div><small>{item.status}</small><h2>{item.name}</h2><p>{item.body}</p></div><span>Preview record</span></article>)}</section></main>
